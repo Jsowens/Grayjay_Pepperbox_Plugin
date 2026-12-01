@@ -1,0 +1,95 @@
+{
+    "name": "Pepperbox",
+    "description": "Watch your Pepperbox TV subscription in Grayjay. Requires a Pepperbox account with an active subscription.",
+    "author": "Jsowens",
+    "authorUrl": "https://github.com/Jsowens",
+    "platformUrl": "https://www.pepperbox.tv",
+    "sourceUrl": "https://raw.githubusercontent.com/Jsowens/Grayjay_Pepperbox_Plugin/main/PepperboxConfig.json",
+    "repositoryUrl": "https://github.com/Jsowens/Grayjay_Pepperbox_Plugin",
+    "scriptUrl": "./PepperboxScript.js",
+    "version": 0,
+    "iconUrl": "./Pepperbox.ico",
+    "id": "683e55ad-12ef-417c-9ef8-8940de3c0329",
+    "packages": [
+        "Http"
+    ],
+    "allowEval": false,
+    "allowUrls": [
+        "pepperbox.tv",
+        ".pepperbox.tv",
+        "content.pepperbox.tv",
+        "content-cache.pepperbox.tv",
+        "user.pepperbox.tv",
+        "kms.pepperbox.tv",
+        "images-b.pepperbox.tv",
+        "images.pepperbox.tv",
+        "cdn-velocity.protomedia.ninja"
+    ],
+    "authentication": {
+        "loginUrl": "https://www.pepperbox.tv/login",
+        "completionUrl": "https://content.pepperbox.tv/v5/userchannels/?*",
+        "userAgent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.200 Mobile Safari/537.36",
+        "domainHeadersToFind": {
+            ".pepperbox.tv": [
+                "authorization"
+            ]
+        },
+        "loginWarning": "Sign in with your Pepperbox email and password. Grayjay will close this window automatically once you are signed in."
+    },
+    "settings": [
+        {
+            "variable": "homeFeed",
+            "name": "Home feed",
+            "description": "What the Home tab shows",
+            "type": "Dropdown",
+            "default": "0",
+            "options": [
+                "Recommended",
+                "Popular",
+                "Following",
+                "Latest"
+            ]
+        }
+    ],
+    "supportedClaimTypes": [],
+    "changelog": {
+        "2": [
+            "Rewrite: login through the official Pepperbox sign-in page"
+        ],
+        "3": [
+            "Show a 'Signed in to Pepperbox' message when the session is confirmed"
+        ],
+        "4": [
+            "Home feed: recommended for you (popular as fallback)",
+            "Search",
+            "Creator pages with Latest, Popular, Oldest and Exclusives",
+            "Video playback with Widevine DRM and subtitles"
+        ],
+        "5": [
+            "Creator search (Channels tab)",
+            "Fix NaN values logged on Grayjay Desktop when opening videos and creators",
+            "Read the video length from the stream manifest"
+        ],
+        "6": [
+            "Fix playback on Grayjay Desktop (manifest could not be parsed)",
+            "Show the 'Signed in to Pepperbox' message once instead of several times"
+        ],
+        "7": [
+            "Comments and replies, with pinned comments first",
+            "Search inside a creator's videos",
+            "Up next recommendations under a video"
+        ],
+        "8": [
+            "Fix comment replies not loading on Grayjay Desktop",
+            "Fix up next recommendations not showing under a video on Grayjay Desktop",
+            "Creator pages: Popular, Oldest and Exclusives are available as playlists"
+        ],
+        "9": [
+            "Setting: choose the Home feed (Recommended, Popular, Following or Latest)",
+            "Import the creators you follow as Grayjay subscriptions",
+            "Live streams are shown first on Home when Pepperbox has any (untested)"
+        ]
+    },
+    "scriptSignature": "EewcLpjxOGqONoiREfmm8W8OCejiWGmylClaCNOxU1RIoJJf1YrlZbKreGmUxztTObwJKaqeCwproEgLAf+mI6mNn3f3X6n8+8TnlOuR76vjgrzGwMJcaT/WnJ5W5fDfCgi2NH1AFAI4JHdyD+c75HhEM9O6GVCdT85ptEh8cHnH0Z9gXgMYq67jWc0pqFwqOZXZQha5WW1ESAMChXlpDuigly41IfQC7WKO4kvqNoUtdHxQ2iCIKCft4HKyPiiAeNlhkGPJxYkr8eSsG+NcR+SMK+Lbh8MSXtyu0N/8cK+Vieb/WnrwJ2qDq/2p/NtwGgnG7DVCD4ggawQ8ibhqGw==",
+    "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtFafre6kBRcHCm4cNJipVTF2eBhdva6zVdOMZFgLe/vVKeOtJO/Ug0gnq11TSVorH7GORzeJjD2sy28JGSUMBsTt2udARW7ecrRjk9TLLPzZRLTTbjsJqJc48aCapuHo3oMDzL96ToSKGKdt25qNdx+EWXnCYv5dS+2CJcpbkIpeq1uADMWeDcWCJX0XEa4zjIExWJaJSA7Ab6mdewe/rU0OlzPEkx3ZqnkkPUjeXzmOUMSEUYuTSrBbSvq+Zhu5IkEt1YNbEJ16RU3Pv0cI26FbW6xMqJQQoZEpro/4ie+LLd2R4Wnzk0Tq7gG7g9G0i5r8Q3Q7osA6A8pjD5RXtwIDAQAB"
+}
